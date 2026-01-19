@@ -60,8 +60,6 @@ leetcode-metrics-app/
 
 ▶️ Running Locally
 1️⃣ Clone the repository
-git clone https://github.com/Pawanmehra01/Leetcode-Metrices.git
-cd Leetcode-Metrices
 
 2️⃣ Start Backend
 cd backend
